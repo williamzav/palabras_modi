@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buscador y Reemplazador de Texto</title>
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="./public/css/b5/bootstrap.css">
+  <link rel="stylesheet" href="./public/css/font_awesome/all.css">
+  <link rel="stylesheet" href="./public/css/main.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Scripts base -->
+  <script src="./public/js/font_awesome/all.js"></script>
+  <script src="./public/js/b5/popper.js"></script>
+  <script src="./public/js/b5/bootstrap.js"></script>
+  <script src="./public/js/jquery/jquery.js"></script>
+</head>
+
+<body class="bg-light d-flex align-items-center justify-content-center vh-100">
+
+  <!-- 🔹 CARD más ancha -->
+  <div class="card shadow-lg p-4 text-center" 
+       style="max-width: 950px; width: 95%; background-color: rgb(231, 174, 204);">
+       
+    <h3 class="mb-4 fw-bold">Buscador y Reemplazador de Texto</h3>
+
+    <!-- Texto original -->
+    <textarea id="textoOriginal" class="form-control mb-3" rows="6" placeholder="Escribe o pega aquí tu texto..."></textarea>
+
+    <!-- Buscar -->
+    <div class="input-group mb-3">
+      <input type="text" id="palabra" class="form-control" placeholder="Palabra / letra / carácter a buscar">
+      <button class="btn btn-info" id="btnBuscar"><i class="fa-solid fa-search"></i> Buscar</button>
+    </div>
+
+    <!-- Mostrar conteo -->
+    <p id="conteo" class="fw-bold text-dark"></p>
+
+    <!-- Resultado original con resaltado -->
+    <div class="text-start mb-4">
+      <h5 class="fw-semibold text-center">Texto con coincidencias:</h5>
+      <div id="resultadoOriginal" class="border rounded bg-white p-3" style="min-height: 120px;"></div>
+    </div>
+
+    <!-- Reemplazar -->
+    <div class="input-group mb-3">
+      <input type="text" id="reemplazo" class="form-control" placeholder="Palabra o texto de reemplazo">
+      <button class="btn btn-success" id="btnReemplazar"><i class="fa-solid fa-arrows-rotate"></i> Reemplazar</button>
+    </div>
+
+    <!-- Resultado modificado -->
+    <div class="text-start">
+      <h5 class="fw-semibold text-center">Texto modificado:</h5>
+      <div id="resultadoModificado" class="border rounded bg-white p-3" style="min-height: 120px;"></div>
+    </div>
+
+    <!-- Botón limpiar -->
+    <div class="mt-4">
+      <button class="btn btn-danger" id="btnLimpiar"><i class="fa-solid fa-trash"></i> Limpiar todo</button>
+    </div>
+  </div>
+
+  <script src="./main.js"></script>
+
+</body>
+</html>
+  
